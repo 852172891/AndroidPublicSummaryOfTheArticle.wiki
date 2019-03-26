@@ -38,3 +38,6 @@ http://hukai.me/google-io-2018-android-jetpack-workmanager/
 http://gityuan.com/2017/03/10/job_scheduler_service/
 
 
+WorkManager Basics
+
+https://medium.com/androiddevelopers/workmanager-basics-beba51e94048
