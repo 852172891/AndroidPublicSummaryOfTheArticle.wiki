@@ -28,3 +28,13 @@
 
 > 总结：使用MVVM尝试开发Github客户端及对编程的一些思考
 
+Android Jetpack - 使用WorkManager处理简单的后台任务
+
+http://hukai.me/google-io-2018-android-jetpack-workmanager/
+ 
+
+理解JobScheduler机制
+
+http://gityuan.com/2017/03/10/job_scheduler_service/
+
+
